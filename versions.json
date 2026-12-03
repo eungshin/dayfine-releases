@@ -1,19 +1,19 @@
 {
-  "latest": "0.3.14",
-  "download_url": "https://github.com/eungshin/dayfine-releases/releases/tag/v0.3.14",
-  "notes_url": "https://github.com/eungshin/dayfine-releases/releases/tag/v0.3.14",
+  "latest": "0.3.15",
+  "download_url": "https://github.com/eungshin/dayfine-releases/releases/tag/v0.3.15",
+  "notes_url": "https://github.com/eungshin/dayfine-releases/releases/tag/v0.3.15",
   "critical": false,
-  "installer_url": "https://github.com/eungshin/dayfine-releases/releases/download/v0.3.14/Dayfine-Setup-0.3.14.exe",
-  "installer_sha256": "33169ec37845ecab014543142df8f9e39803c1bd77f1e96869d387537e5f1790",
-  "installer_size": 99110759,
+  "installer_url": "https://github.com/eungshin/dayfine-releases/releases/download/v0.3.15/Dayfine-Setup-0.3.15.exe",
+  "installer_sha256": "1f5195a819a739b0705156a9a6af6d11a9fb4e775a2322eada316aa8cc488630",
+  "installer_size": 99102698,
   "platforms": {
     "windows": {
-      "version": "0.3.14",
-      "installer_url": "https://github.com/eungshin/dayfine-releases/releases/download/v0.3.14/Dayfine-Setup-0.3.14.exe",
-      "installer_sha256": "33169ec37845ecab014543142df8f9e39803c1bd77f1e96869d387537e5f1790",
-      "installer_size": 99110759
+      "version": "0.3.15",
+      "installer_url": "https://github.com/eungshin/dayfine-releases/releases/download/v0.3.15/Dayfine-Setup-0.3.15.exe",
+      "installer_sha256": "1f5195a819a739b0705156a9a6af6d11a9fb4e775a2322eada316aa8cc488630",
+      "installer_size": 99102698
     }
   },
-  "signature": "ed25519:p7c7BdmeFEFGsbv6ewb5FL7gDrVGs2hwemzVg8OzGMHIQ4TV24q9ikzA5ysZsXrfbrX1TaTlWLt_xTyofMC0BA",
+  "signature": "ed25519:fdot1G53QpQkzORhvMKqJEDQtSsYb6U_drXCOLh_qTQcSUnHYGnMGcmgt2nOiF9nMHECQGG96B7OQydkmkRYAg",
   "min_version": "0.3.13"
 }
